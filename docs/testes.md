@@ -1,7 +1,7 @@
 # Testes e validação
 
-A suíte verifica o MiniPy desde os tokens até a execução da AST. São 125
-programas: 56 válidos e 69 inválidos, além de três verificações do scanner.
+A suíte verifica o MiniPy desde os tokens até a execução da AST. São 128
+programas: 58 válidos e 70 inválidos, além de três verificações do scanner.
 
 ```sh
 make test
@@ -11,8 +11,8 @@ O alvo compila `parser` e `tokens` e chama `testes/run_tests.sh`. O resumo
 esperado da suíte atual é:
 
 ```text
-validos: 56/56 passaram.
-invalidos: 69/69 passaram.
+validos: 58/58 passaram.
+invalidos: 70/70 passaram.
 Total de falhas: 0
 ```
 
@@ -92,6 +92,12 @@ python3 testes/testar_valores.py --memcheck
 `_exec_`, respeitando AST e execução. Prefere Valgrind e usa AddressSanitizer
 como alternativa quando compilador e sistema oferecem o runtime necessário.
 Os verificadores Python com `--memcheck` exigem Valgrind.
+
+## Validação da suíte no Linux — 28 de novembro de 2026
+
+O comando `make test` aprovou os 128 programas (58 válidos e 70 inválidos)
+e as três verificações do scanner, sem falhas. As verificações de memória
+permanecem documentadas no registro histórico de 26 de novembro abaixo.
 
 ## Validação final no Linux — 26 de novembro de 2026
 
