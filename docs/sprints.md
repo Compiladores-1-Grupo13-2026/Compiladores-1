@@ -168,7 +168,9 @@ Na data de **26 de novembro de 2026**, as issues #28, #30 e #31 estavam fechadas
 
 ## Validação registrada
 
-A validação final foi registrada em **26 de novembro de 2026**, em ambiente Linux.
+Na execução de `make test` em Linux em **28 de novembro de 2026**, passaram **128/128 programas**: **58 válidos** e **70 inválidos**, além das **3 verificações do scanner**.
+
+A validação final de **26 de novembro de 2026**, também em Linux, permanece registrada abaixo como histórico. As verificações de memória referem-se a essa data.
 
 | Verificação | Resultado |
 | --- | --- |

@@ -158,10 +158,13 @@ python3 testes/verificar_b.py
 make memcheck
 ```
 
-Na validação final realizada em Linux em **26 de novembro de 2026**, foram aprovados:
+Na execução de `make test` em Linux em **28 de novembro de 2026**, foram aprovados:
 
-- **125 programas:** 56 válidos e 69 inválidos.
+- **128 programas:** 58 válidos e 70 inválidos.
 - **3 verificações do scanner.**
+
+A validação de **26 de novembro de 2026** também registrou:
+
 - **67 expectativas** do verificador B, sem divergências, além de 9 verificações adicionais.
 - Testes P4 com runtime e verificação de memória.
 - Testes de valores P1 com verificação de memória.
@@ -182,7 +185,7 @@ Para gerar e visualizar a documentação em um ambiente Python isolado:
 ```sh
 python3 -m venv .venv-docs
 . .venv-docs/bin/activate
-python -m pip install -r requirements-docs.txt
+python -m pip install -r docs/requirements.txt
 python -m mkdocs build --strict
 python -m mkdocs serve
 ```
