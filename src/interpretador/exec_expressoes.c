@@ -1,5 +1,16 @@
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/exec_expressoes.c
+ * Descrição: avaliação de literais e operações aritméticas, com
+ *            concatenação e repetição de textos e listas.
+ */
 
-#include "Interpretador/interpretador.h"
+
+#include "interpretador/interpretador.h"
 
 #include <limits.h>
 #include <math.h>

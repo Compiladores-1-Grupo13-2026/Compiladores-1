@@ -1,5 +1,4 @@
-
-# MiniPy — Equipe 13
+# MiniPy - Equipe 13
 
 Interpretador didático de um subconjunto de Python, implementado em **C + Flex + Bison**. O MiniPy executa expressões, condicionais, laços, listas e funções com recursão. Também oferece indexação de textos, funções embutidas e dobramento de constantes na AST. Blocos usam `{ }`; comandos terminam com `;` ou quebra de linha.
 
@@ -233,7 +232,7 @@ Consulte os detalhes em [Interpretador](docs/interpretador.md) e [Decisões téc
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/Antedeguemon21">
+      <a href="https://github.com/LeonardoRodriguesMarrtinns99">
         <img src="https://github.com/LeonardoRodriguesMarrtinns99.png" width="100" alt="Leonardo"/><br />
         <sub><b>Leonardo</b></sub>
       </a>

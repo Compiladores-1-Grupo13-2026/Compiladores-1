@@ -1,5 +1,16 @@
-#include "Interpretador/interpretador.h"
-#include "Interpretador/ambiente.h"
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/interpretador.c
+ * Descrição: coordenação da execução do programa, com despacho
+ *            dos nós da AST, execução de blocos e tratamento de erros.
+ */
+
+#include "interpretador/interpretador.h"
+#include "interpretador/ambiente.h"
 
 #include <setjmp.h>
 #include <stdarg.h>

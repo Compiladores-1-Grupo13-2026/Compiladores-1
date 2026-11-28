@@ -1,5 +1,16 @@
-#include "Interpretador/interpretador.h"
-#include "Interpretador/ambiente.h"
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/exec_lacos.c
+ * Descrição: execução de while e for, iteração sobre listas
+ *            e textos e controle de break, continue e limite de iterações.
+ */
+
+#include "interpretador/interpretador.h"
+#include "interpretador/ambiente.h"
 
 #include <stddef.h>
 

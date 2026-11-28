@@ -1,4 +1,15 @@
-#include "Interpretador/interpretador.h"
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/exec_condicoes.c
+ * Descrição: avaliação do valor lógico, de comparações e de
+ *            operadores lógicos com curto-circuito, além de condicionais.
+ */
+
+#include "interpretador/interpretador.h"
 
 #include <string.h>
 

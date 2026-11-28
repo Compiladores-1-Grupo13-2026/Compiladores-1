@@ -1,5 +1,16 @@
-#include "Interpretador/interpretador.h"
-#include "Interpretador/ambiente.h"
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/exec_funcoes.c
+ * Descrição: definição e chamada de funções, tratamento de
+ *            retornos e execução das funções embutidas print, range e len.
+ */
+
+#include "interpretador/interpretador.h"
+#include "interpretador/ambiente.h"
 
 #include <limits.h>
 #include <stdint.h>

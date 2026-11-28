@@ -1,5 +1,16 @@
-#include "Interpretador/valor.h"
-#include "Interpretador/interpretador.h"
+/*
+ * FGA0003 - Compiladores 1
+ * Curso de Engenharia de Software
+ * Universidade de Brasília (UnB)
+ * Equipe 13 - MiniPy
+ *
+ * Arquivo: src/interpretador/lista.c
+ * Descrição: criação de listas, inclusão de itens, construção
+ *            do valor de lista e liberação do vetor e de seus elementos.
+ */
+
+#include "interpretador/valor.h"
+#include "interpretador/interpretador.h"
 
 #include <limits.h>
 #include <stdint.h>
