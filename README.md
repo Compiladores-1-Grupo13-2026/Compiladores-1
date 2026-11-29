@@ -174,38 +174,6 @@ Os resultados detalhados, critérios e limites das ferramentas estão em [Testes
 
 No Windows/MSYS2, o build pode usar `LDLIBS=-lm`; o teste CRLF precisa preservar os bytes de entrada. As expectativas canônicas seguem a leitura do Linux. Os detalhes de ambiente estão no [guia de compilação](docs/src.md).
 
-## Documentação
-
-O site MkDocs apresenta a [linguagem](docs/index.md), os [exemplos e o manual de uso](docs/exemplos.md), a [AST](docs/ast.md), a [otimização](docs/otimizacao.md), as [decisões técnicas](docs/decisoes.md), o [interpretador](docs/interpretador.md) e as [funções](docs/funcoes.md).
-
-A organização dos fontes está em [Código-fonte](docs/src.md); os resultados e limites dos testes estão em [Testes](docs/testes.md); os recursos disponíveis e o histórico das entregas estão em [Estado do projeto](docs/sprints.md).
-
-Para gerar e visualizar a documentação em um ambiente Python isolado:
-
-```sh
-python3 -m venv .venv-docs
-. .venv-docs/bin/activate
-python -m pip install -r docs/requirements.txt
-python -m mkdocs build --strict
-python -m mkdocs serve
-```
-
-No Windows, ative o ambiente com:
-
-```powershell
-.\.venv-docs\Scripts\Activate.ps1
-```
-
-O servidor local mostra a documentação em <http://127.0.0.1:8000/Compiladores-1/>.
-
-## Limites do subconjunto
-
-MiniPy não executa Python padrão. Ainda não há fatiamento, indexação encadeada nem métodos de listas como `append`. A indexação e a iteração de textos percorrem bytes, sem decodificação de caracteres UTF-8.
-
-Listas compartilham referências e a contagem de referências não coleta ciclos. A comparação de estruturas cíclicas também possui limitações. Funções consultam o quadro atual e o global, sem closures. Há limites de 1.000.000 de iterações por laço e 1000 chamadas aninhadas.
-
-Consulte os detalhes em [Interpretador](docs/interpretador.md) e [Decisões técnicas](docs/decisoes.md).
-
 ## Membros
 
 <table>
