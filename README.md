@@ -51,13 +51,6 @@ Para consultar os comandos disponíveis, use `--ast` para visualizar a árvore s
 
 No Windows, consulte as instruções específicas para MSYS2 na [documentação de compilação](docs/src.md).
 
-## Documentação
-
-A documentação técnica apresenta com mais detalhes a linguagem, sua arquitetura, a AST, o interpretador, a otimização e os testes.
-
-**[Acessar a documentação do MiniPy](https://compiladores-1-grupo13-2026.github.io/Compiladores-1/)**
-
-
 ## Membros
 
 <table>
