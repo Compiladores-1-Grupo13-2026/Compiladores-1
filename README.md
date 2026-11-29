@@ -38,13 +38,13 @@ make
 Com o executável `parser` compilado, informe o arquivo MiniPy pela entrada padrão:
 
 ```sh
-./parser < caminho/do/programa.mpy
+./parser < caminho/do/programa.mpy ou caminho/do/programa.txt
 ```
 
 Também é possível usar o alvo auxiliar do Makefile:
 
 ```sh
-make run ARQ=caminho/do/programa.mpy
+make run ARQ=caminho/do/programa.mpy ou caminho/do/programa.txt
 ```
 
 Para consultar os comandos disponíveis, use `--ast` para visualizar a árvore sintática, `--ast-otimizada` para visualizar a árvore após a otimização e `--ast-tipos` para visualizar os tipos inferidos. O executável `tokens`, gerado com `make tokens`, permite inspecionar os tokens reconhecidos pelo scanner.
